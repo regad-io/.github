@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
+    <img alt="regadio" src="logo-light.svg" height="96">
+  </picture>
+</p>
+
 # regadio
 
 **Event-driven replication between S3-compatible storages.**
